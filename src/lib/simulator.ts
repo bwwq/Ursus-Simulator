@@ -15,6 +15,7 @@ import {
   coreEvents,
   endings,
   origins,
+  statLabels,
   talents,
 } from "@/data/soloData";
 
@@ -101,7 +102,7 @@ export function modText(mods: StatMods) {
 
   return entries
     .filter(([, value]) => value !== 0)
-    .map(([key, value]) => `${key}:${value > 0 ? "+" : ""}${value}`)
+    .map(([key, value]) => `${statLabels[key]}:${value > 0 ? "+" : ""}${value}`)
     .join("  ");
 }
 
@@ -431,7 +432,10 @@ export function resolveSoloChoice(
 export function choicePreview(choice: SoloChoice) {
   const visible = Object.entries(choice.effects)
     .filter(([, value]) => value !== 0)
-    .map(([key, value]) => `${key} ${Number(value) > 0 ? "+" : ""}${value}`);
+    .map(
+      ([key, value]) =>
+        `${statLabels[key as StatKey]} ${Number(value) > 0 ? "+" : ""}${value}`,
+    );
 
   return visible.length > 0 ? visible.join(" / ") : "无显著变化";
 }

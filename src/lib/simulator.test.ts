@@ -7,6 +7,7 @@ import {
 } from "@/lib/reviewStore";
 import {
   buildEventPool,
+  choicePreview,
   createSoloState,
   defaultAllocation,
   resolveSoloChoice,
@@ -118,6 +119,17 @@ describe("solo simulator", () => {
     expect(state.age).toBe(8);
     expect(state.activeEvent).toBeDefined();
     expect(state.stats.body).toBeGreaterThan(0);
+  });
+
+  it("renders single-player choice previews with localized stat labels", () => {
+    expect(
+      choicePreview({
+        id: "push-cart",
+        label: "帮忙推车",
+        outcome: "车夫分给你一块硬面包。",
+        effects: { ration: 4, heat: -3, will: -2 },
+      }),
+    ).toBe("口粮 +4 / 追缉 -3 / 意志 -2");
   });
 
   it("can reach the revolt crown ending through high influence and uprising tags", () => {

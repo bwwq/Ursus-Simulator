@@ -20,7 +20,6 @@ import {
   Sun,
   ThumbsDown,
   ThumbsUp,
-  Wand2,
 } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
@@ -504,23 +503,6 @@ function App() {
     setSoloState(undefined);
   }
 
-  function autoRunSolo() {
-    let nextState = soloState ?? createSoloState(originId, talentIds, allocation, approvedEvents);
-    let guard = 0;
-
-    while (!nextState.ending && guard < 60) {
-      const choices = nextState.activeEvent?.choices ?? [];
-      const choice = choices[Math.floor(Math.random() * choices.length)];
-      if (!choice) {
-        break;
-      }
-      nextState = resolveSoloChoice(nextState, choice.id, approvedEvents);
-      guard += 1;
-    }
-
-    setSoloState(nextState);
-  }
-
   function chooseSolo(choiceId: string) {
     setSoloState((current) =>
       current ? resolveSoloChoice(current, choiceId, approvedEvents) : current,
@@ -961,15 +943,6 @@ function App() {
                   <Button className="flex-1" disabled={remainingPoints !== 0} onClick={startSolo}>
                     <Dice5 />
                     重开
-                  </Button>
-                  <Button
-                    variant="outline"
-                    className="flex-1"
-                    disabled={remainingPoints !== 0}
-                    onClick={autoRunSolo}
-                  >
-                    <Wand2 />
-                    跑完一生
                   </Button>
                   <Button variant="outline" size="icon" onClick={restartSolo} aria-label="清空单机进度">
                     <RefreshCcw />
