@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="Snowy imperial city silhouette">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#dceef0"/>
+      <stop offset="0.45" stop-color="#9ab2b6"/>
+      <stop offset="1" stop-color="#4c5962"/>
+    </linearGradient>
+    <linearGradient id="snow" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#f6faf8"/>
+      <stop offset="1" stop-color="#ccd9d0"/>
+    </linearGradient>
+    <filter id="soft" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="420" fill="url(#sky)"/>
+  <g opacity="0.22" fill="#f8fffb">
+    <circle cx="95" cy="50" r="2.5"/>
+    <circle cx="210" cy="88" r="1.8"/>
+    <circle cx="356" cy="36" r="2.2"/>
+    <circle cx="498" cy="72" r="1.6"/>
+    <circle cx="650" cy="44" r="2"/>
+    <circle cx="812" cy="90" r="2.4"/>
+    <circle cx="980" cy="42" r="1.8"/>
+    <circle cx="1096" cy="76" r="2.2"/>
+  </g>
+  <path d="M0 252c95-42 187-48 280-19 91 28 177 14 260-40 95-61 199-70 312-26 101 40 217 42 348 8v245H0z" fill="#738484" opacity="0.42" filter="url(#soft)"/>
+  <g fill="#26333a">
+    <path d="M0 304h1200v116H0z"/>
+    <path d="M72 198h56v106H72zM148 174h74v130h-74zM242 222h58v82h-58zM327 153h72v151h-72zM419 207h91v97h-91zM535 176h48v128h-48zM602 136h86v168h-86zM714 214h60v90h-60zM799 162h80v142h-80zM902 205h64v99h-64zM989 132h70v172h-70zM1083 190h54v114h-54z"/>
+    <path d="M161 154h48l-24-48zM338 132h50l-25-56zM617 112h56l-28-66zM1003 106h42l-21-54z"/>
+  </g>
+  <g fill="#3f1518" opacity="0.86">
+    <path d="M0 292h1200v24H0z"/>
+    <path d="M136 280h168v18H136zM548 272h188v22H548zM842 278h246v19H842z"/>
+  </g>
+  <g fill="#d7c07a" opacity="0.8">
+    <rect x="165" y="214" width="12" height="26"/>
+    <rect x="193" y="220" width="12" height="20"/>
+    <rect x="358" y="205" width="12" height="30"/>
+    <rect x="638" y="192" width="13" height="34"/>
+    <rect x="835" y="210" width="11" height="27"/>
+    <rect x="1020" y="184" width="13" height="36"/>
+  </g>
+  <path d="M0 340c132-22 254-18 368 10 118 29 243 25 377-12 152-42 304-45 455-8v90H0z" fill="url(#snow)"/>
+  <path d="M40 350h1120" stroke="#f9fffd" stroke-width="3" opacity="0.7"/>
+  <g stroke="#5b2b2d" stroke-width="8" stroke-linecap="round" opacity="0.8">
+    <path d="M145 340c28-38 55-38 82 0"/>
+    <path d="M608 330c36-46 75-46 116 0"/>
+    <path d="M926 338c48-56 96-56 143 0"/>
+  </g>
+</svg>
